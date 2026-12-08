@@ -1,0 +1,31 @@
+name: guadalupe-flood
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - geopandas>=0.14
+  - shapely>=2.0
+  - pyproj
+  - pyogrio
+  - rasterio
+  - scikit-image
+  - scikit-learn
+  - mapclassify
+  - matplotlib
+  - requests
+  - pyarrow
+  - xarray
+  - netcdf4
+  - adjusttext
+  - jupyterlab
+  - ipykernel
+  - nbclient
+  - nbformat
+  - pytest
+  - pip
+  - pip:
+      - overturemaps
+      - -e .

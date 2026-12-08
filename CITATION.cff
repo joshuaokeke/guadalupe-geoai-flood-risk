@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+title: "Guadalupe GeoAI flood risk: code for post-flood risk and exposure mapping in the Guadalupe River Basin"
+version: 1.0.0
+date-released: 2026-12-07
+license: MIT
+repository-code: "https://github.com/joshuaokeke/guadalupe-geoai-flood-risk"
+type: software
+authors:
+  - family-names: Okeke
+    given-names: Onyedikachi Joshua
+    affiliation: "Department of Geography and Environmental Studies, Texas State University"
+  - family-names: Sharma
+    given-names: Suraj
+    affiliation: "Department of Geography and Environmental Studies, Texas State University"
+  - family-names: Abakah
+    given-names: Samuel Kojo
+    affiliation: "Department of Geography and Environmental Studies, Texas State University"
+keywords:
+  - flash flood
+  - analytic hierarchy process
+  - height above nearest drainage
+  - high-water marks
+  - social vulnerability
+  - Guadalupe River
+preferred-citation:
+  type: article
+  title: "A GeoAI Framework for Post-Flood Risk and Exposure Mapping in the Guadalupe River Basin: Monitoring Data Integration After the July 2025 Texas Hill Country Flood"
+  authors:
+    - family-names: Okeke
+      given-names: Onyedikachi Joshua
+    - family-names: Sharma
+      given-names: Suraj
+    - family-names: Abakah
+      given-names: Samuel Kojo
+  journal: "Environmental Monitoring and Assessment"
+  status: submitted
