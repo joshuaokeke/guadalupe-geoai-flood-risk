@@ -24,7 +24,7 @@ Exposure combines dasymetric residents, building footprints, roads and critical 
 
 * The literature-based AHP matrix is consistent (CR = 0.010); fluvial criteria carry 0.346 and pluvial criteria 0.654 of the weight.
 * Against the extent reconstructed from 227 high-water marks the hazard index reaches AUC = 0.842, and against the FEMA floodplain AUC = 0.809.
-* The High and Very High classes cover 29.5% of Kerr County yet hold 94.6% of the marks, 54.1% of 52,015 modelled residents, 50.1% of buildings and 134 of 151 critical facilities, including 42 of 51 camps.
+* The High and Very High classes cover 29.5% of Kerr County yet hold 94.6% of the marks, 54.1% of 52,015 modelled residents, 50.1% of buildings and 134 of 151 critical facilities, including 42 of 51 camps within the basin.
 * Across the basin, the screening index places 22.2% of buildings on High or Very High land.
 
 ## Repository layout
