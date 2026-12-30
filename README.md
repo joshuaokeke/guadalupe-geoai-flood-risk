@@ -5,7 +5,7 @@
 
 Code for the paper:
 
-> Okeke, O. J., Sharma, S., and Abakah, S. K. *A GeoAI Framework for Post-Flood Risk and Exposure Mapping in the Guadalupe River Basin: Monitoring Data Integration After the July 2025 Texas Hill Country Flood.* Submitted to *Environmental Monitoring and Assessment*.
+> Okeke, O. J., Sharma, S., and Abakah, S. K. *A GeoAI Framework for Post-Flood Risk and Exposure Mapping in the Guadalupe River Basin: Monitoring Data Integration After the July 2025 Texas Hill Country Flood.* Submitted to *Geoenvironmental Disasters*.
 
 Department of Geography and Environmental Studies, Texas State University, San Marcos, Texas, USA.
 
